@@ -1,0 +1,14 @@
+# Compiled files
+*.exe
+*.o
+*.out
+*.a
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

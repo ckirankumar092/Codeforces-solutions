@@ -16,7 +16,7 @@ for /f "tokens=1-2 delims=/:" %%a in ('time /t') do (set mytime=%%a%%b)
 git commit -m "Update: %mydate% %mytime%"
 
 echo Pushing to GitHub...
-git push origin master
+git push origin main
 
 if %ERRORLEVEL% EQU 0 (
     echo.
